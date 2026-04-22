@@ -283,8 +283,8 @@ const TrackCostsSection = () => {
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed">
                 Replace manual, repetitive job forms with an intelligent agent
-                that submits high-quality applications aligned with each user&apos;s
-                resume and instruction prompts.
+                that submits high-quality applications aligned with each
+                user&apos;s resume and instruction prompts.
               </p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
@@ -553,7 +553,8 @@ const Footer = () => {
               <span className="text-xl font-semibold">ApplyPilot AI</span>
             </div>
             <p className="text-white mb-6">
-              The AI-powered platform helping unemployed people apply for jobs faster.
+              The AI-powered platform helping unemployed people apply for jobs
+              faster.
             </p>
           </motion.div>
 
@@ -658,7 +659,7 @@ const Footer = () => {
                   href="/dashboard"
                   className="text-white hover:text-white transition-colors"
                 >
-                  Login to Dashboard
+                  Deploy Agent
                 </Link>
               </motion.li>
               <motion.li
@@ -669,7 +670,7 @@ const Footer = () => {
                   href="/dashboard"
                   className="text-white hover:text-white transition-colors"
                 >
-                  Login
+                  Deploy Agent
                 </Link>
               </motion.li>
             </ul>
@@ -775,7 +776,7 @@ const LandingPage = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      <Header />
+      <Header showDashboardLink />
 
       {/* Hero Section */}
       <motion.main
@@ -821,7 +822,7 @@ const LandingPage = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                Login
+                Deploy Agent
               </motion.button>
             </Link>
           </motion.div>
